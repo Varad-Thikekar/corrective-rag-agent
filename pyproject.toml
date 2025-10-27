@@ -1,0 +1,17 @@
+[project]
+name = "rag-with-langgraph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.14.2",
+    "chromadb>=1.2.1",
+    "langchain>=1.0.2",
+    "langchain-community>=0.4",
+    "langchain-google-genai>=3.0.0",
+    "langchain-openai>=1.0.1",
+    "langchain-text-splitters>=1.0.0",
+    "langchainhub>=0.1.21",
+    "load-dotenv>=0.1.0",
+]
