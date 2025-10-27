@@ -44,8 +44,8 @@ The LangGraph implementation follows these steps:
 
 1.  **Clone the Repository:**
     ```bash
-    git clone <your-repository-url>
-    cd <your-repository-name>
+    git clone https://github.com/Varad-Thikekar/corrective-rag-agent
+    cd corrective-rag-agent
     ```
 
 2.  **Create and Activate Virtual Environment:**
